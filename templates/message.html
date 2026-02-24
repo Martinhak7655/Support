@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/message.css">
+    <title>Message</title>
+</head>
+<body>
+    <form action="/api/send_message" method="POST">
+        <input type="text" placeholder="Enter Your Username" name="username">
+        <input type="text" placeholder="Enter Your Id" name="id">
+        <input type="text" placeholder="Enter your problem" name="problem">
+        <button>Send</button>
+    </form>
+</body>
+</html>
